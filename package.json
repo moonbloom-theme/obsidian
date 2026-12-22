@@ -1,0 +1,12 @@
+{
+  "name": "Moonbloom",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "stylelint \"**/*.css\"",
+    "sync": "cp theme.css manifest.json /home/me/Documents/obsidian/.obsidian/themes/Moonbloom/"
+  },
+  "devDependencies": {
+    "stylelint": "^17.0.0",
+    "stylelint-config-obsidianmd": "^0.1.0"
+  }
+}
