@@ -1,6 +1,5 @@
 /*
 Moonbloom for Obsidian
-One theme with Misty Dawn in light mode and Cozy Night in dark mode.
 */
 
 .theme-light {
@@ -19,7 +18,6 @@ One theme with Misty Dawn in light mode and Cozy Night in dark mode.
   --color-base-60: #6c6678;
   --color-base-70: #5b5669;
   --color-base-100: #353047;
-
   --color-red-hover: #9f175c;
   --input-focus-shadow: 0 0 0 2px rgba(75, 115, 196, 0.2);
 
@@ -64,7 +62,7 @@ One theme with Misty Dawn in light mode and Cozy Night in dark mode.
   --text-normal: #353047;
   --text-muted: #6c6678;
   --text-faint: #6c6678;
-  --text-on-accent: #ffffff;
+  --text-on-accent: #fff;
   --text-on-accent-inverted: #353047;
   --text-success: #165f50;
   --text-warning: #774a18;
@@ -169,9 +167,8 @@ One theme with Misty Dawn in light mode and Cozy Night in dark mode.
   --color-base-60: #b1aaba;
   --color-base-70: #c8c2d1;
   --color-base-100: #e8e3ee;
-
   --color-red-hover: #ad5372;
-  --input-focus-shadow: 0 0 0 2px rgba(110, 159, 240, 0.24);
+  --input-focus-shadow: 0 0 0 2px #6e9ff03d;
 
   /* Named palette accents */
   --color-red: #d86a91;
@@ -196,7 +193,7 @@ One theme with Misty Dawn in light mode and Cozy Night in dark mode.
   --background-secondary-alt: var(--color-base-20);
   --menu-border-color: var(--color-base-30);
   --workspace-background-translucent: var(--background-secondary);
-  --background-modifier-hover: rgba(232, 227, 238, 0.06);
+  --background-modifier-hover: #e8e3ee0f;
   --background-modifier-active-hover: var(--color-base-20);
   --background-modifier-border: var(--color-base-20);
   --background-modifier-border-hover: var(--color-base-60);
@@ -204,7 +201,7 @@ One theme with Misty Dawn in light mode and Cozy Night in dark mode.
   --input-focus-border-color: #6e9ff0;
   --background-modifier-form-field: var(--color-base-00);
   --background-modifier-form-field-highlighted: var(--color-base-10);
-  --background-modifier-box-shadow: rgba(0, 0, 0, 0.42);
+  --background-modifier-box-shadow: #0000006b;
   --background-modifier-success: #19372f;
   --background-modifier-error: #402431;
   --background-modifier-error-hover: #523041;
@@ -338,12 +335,7 @@ body,
   background-color: var(--background-secondary);
 }
 
-.workspace-split.mod-left-split .workspace-leaf-content,
-.workspace-split.mod-right-split .workspace-leaf-content {
-  background-color: var(--background-secondary);
-}
-
-/* Pin the actual canvas colors to the paired palettes on desktop and mobile. */
+/* Apply the palette tokens to the app canvas. */
 body.theme-light,
 body.theme-light .app-container,
 body.theme-light .workspace,
@@ -351,7 +343,7 @@ body.theme-light .workspace-tab-container,
 body.theme-light .workspace-leaf-content,
 body.theme-light .view-content,
 body.theme-light .markdown-preview-view {
-  background-color: #edeff6 !important;
+  background-color: var(--background-primary);
 }
 
 body.theme-dark,
@@ -361,7 +353,12 @@ body.theme-dark .workspace-tab-container,
 body.theme-dark .workspace-leaf-content,
 body.theme-dark .view-content,
 body.theme-dark .markdown-preview-view {
-  background-color: #0d0a12 !important;
+  background-color: var(--background-primary);
+}
+
+.workspace-split.mod-left-split .workspace-leaf-content,
+.workspace-split.mod-right-split .workspace-leaf-content {
+  background-color: var(--background-secondary);
 }
 
 body.theme-light .workspace-split.mod-left-split,
