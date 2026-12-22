@@ -1,0 +1,37 @@
+name: Release theme
+
+on:
+  push:
+    tags:
+      - '*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Check tag against manifest version
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          version="$(jq -er '.version' manifest.json)"
+          if [ "$RELEASE_TAG" != "$version" ]; then
+            echo "::error::Tag $RELEASE_TAG does not match manifest version $version"
+            exit 1
+          fi
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v3
+        with:
+          name: Moonbloom ${{ github.ref_name }}
+          generate_release_notes: true
+          draft: false
+          fail_on_unmatched_files: true
+          files: |
+            manifest.json
+            theme.css
