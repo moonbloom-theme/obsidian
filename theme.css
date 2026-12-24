@@ -1,107 +1,122 @@
-/*
-Moonbloom for Obsidian
-*/
-
+/* stylelint-disable selector-class-pattern */
 .theme-light {
   color-scheme: light;
 
-  /* Misty Dawn neutral scale */
-  --color-base-00: #edeff6;
-  --color-base-05: #f3f4f9;
-  --color-base-10: #eceef8;
-  --color-base-20: #dddfea;
-  --color-base-25: #d0d2df;
-  --color-base-30: #c1c2d1;
-  --color-base-35: #adaabb;
-  --color-base-40: #9692a5;
-  --color-base-50: #807b8d;
-  --color-base-60: #6c6678;
-  --color-base-70: #5b5669;
-  --color-base-100: #353047;
-  --color-red-hover: #9f175c;
-  --input-focus-shadow: 0 0 0 2px rgba(75, 115, 196, 0.2);
-
-  /* Named palette accents */
-  --color-red: #b81b6c;
-  --color-green: #087a67;
-  --color-yellow: #915b05;
-  --color-orange: #915b05;
-  --color-blue: #2c63c8;
-  --color-purple: #7f42c2;
-  --color-pink: #ab1a9d;
-  --color-cyan: #2c63c8;
-  --color-accent: #2c63c8;
-  --color-accent-1: #2c63c8;
-  --color-accent-2: #1e54b7;
-  --accent-h: 219.5;
-  --accent-s: 64%;
-  --accent-l: 48%;
-
-  /* Surfaces and separators */
-  --background-primary: var(--color-base-00);
-  --background-primary-alt: var(--color-base-05);
-  --background-secondary: var(--color-base-10);
-  --background-secondary-alt: var(--color-base-20);
-  --menu-border-color: var(--color-base-30);
+  --moonbloom-base-00: #f3f4f9;
+  --moonbloom-base-05: #edeff6;
+  --moonbloom-base-10: #eceef8;
+  --moonbloom-base-20: #dddfea;
+  --moonbloom-base-25: #d0d2df;
+  --moonbloom-base-30: #c1c2d1;
+  --moonbloom-base-35: #adaabb;
+  --moonbloom-base-40: #9692a5;
+  --moonbloom-base-50: #807b8d;
+  --moonbloom-base-60: #6c6678;
+  --moonbloom-base-70: #5b5669;
+  --moonbloom-base-100: #353047;
+  --moonbloom-backdrop: #35304766;
+  --moonbloom-color-red: #b81b6c;
+  --moonbloom-color-green: #087a67;
+  --moonbloom-color-yellow: #915b05;
+  --moonbloom-color-orange: #915b05;
+  --moonbloom-color-blue: #2c63c8;
+  --moonbloom-color-purple: #7f42c2;
+  --moonbloom-color-pink: #ab1a9d;
+  --moonbloom-color-cyan: #2c63c8;
+  --moonbloom-red-hover: #9e175d;
+  --color-base-00: var(--moonbloom-base-00);
+  --color-base-05: var(--moonbloom-base-05);
+  --color-base-10: var(--moonbloom-base-10);
+  --color-base-20: var(--moonbloom-base-20);
+  --color-base-25: var(--moonbloom-base-25);
+  --color-base-30: var(--moonbloom-base-30);
+  --color-base-35: var(--moonbloom-base-35);
+  --color-base-40: var(--moonbloom-base-40);
+  --color-base-50: var(--moonbloom-base-50);
+  --color-base-60: var(--moonbloom-base-60);
+  --color-base-70: var(--moonbloom-base-70);
+  --color-base-100: var(--moonbloom-base-100);
+  --input-focus-shadow: 0 0 0 2px #2c63c833;
+  --moonbloom-color-accent: #2c63c8;
+  --moonbloom-color-accent-1: #2c63c8;
+  --moonbloom-color-accent-2: #2655ab;
+  --moonbloom-callout-bg-purple: #e9dff5;
+  --moonbloom-callout-bg-blue: #dbe4f6;
+  --moonbloom-callout-bg-green: #d5e8e5;
+  --moonbloom-callout-bg-yellow: #ece3d4;
+  --moonbloom-callout-bg-red: #f3d8e6;
+  --moonbloom-callout-bg-quote: #e8e8ee;
+  --color-red: var(--moonbloom-color-red);
+  --color-green: var(--moonbloom-color-green);
+  --color-yellow: var(--moonbloom-color-yellow);
+  --color-orange: var(--moonbloom-color-orange);
+  --color-blue: var(--moonbloom-color-blue);
+  --color-purple: var(--moonbloom-color-purple);
+  --color-pink: var(--moonbloom-color-pink);
+  --color-cyan: var(--moonbloom-color-cyan);
+  --color-accent: var(--moonbloom-color-accent);
+  --color-accent-1: var(--moonbloom-color-accent-1);
+  --color-accent-2: var(--moonbloom-color-accent-2);
+  --background-primary: var(--moonbloom-base-05);
+  --background-primary-alt: var(--moonbloom-base-00);
+  --background-secondary: var(--moonbloom-base-10);
+  --background-secondary-alt: var(--moonbloom-base-20);
+  --moonbloom-border-color: var(--moonbloom-base-30);
+  --menu-border-color: var(--moonbloom-border-color);
   --workspace-background-translucent: var(--background-secondary);
-  --background-modifier-hover: rgba(53, 48, 71, 0.06);
-  --background-modifier-active-hover: var(--color-base-20);
-  --background-modifier-border: var(--color-base-20);
-  --background-modifier-border-hover: var(--color-base-60);
-  --background-modifier-border-focus: #4b73c4;
-  --input-focus-border-color: #4b73c4;
-  --background-modifier-form-field: var(--color-base-00);
-  --background-modifier-form-field-highlighted: var(--color-base-10);
-  --background-modifier-box-shadow: rgba(53, 48, 71, 0.18);
-  --background-modifier-success: #cfe5df;
-  --background-modifier-error: #efd4e0;
-  --background-modifier-error-hover: #e7bfd0;
-  --background-modifier-message: var(--color-base-10);
-
-  /* Text and selection */
-  --text-normal: #353047;
-  --text-muted: #6c6678;
-  --text-faint: #6c6678;
-  --text-on-accent: #fff;
-  --text-on-accent-inverted: #353047;
-  --text-success: #165f50;
-  --text-warning: #774a18;
-  --text-error: #982f5c;
-  --text-accent: #2c63c8;
-  --text-accent-hover: #1e54b7;
-  --text-selection: rgba(44, 99, 200, 0.22);
-  --text-highlight-bg: #ebdfce;
-
-  /* Controls and links */
-  --interactive-normal: var(--color-base-10);
-  --interactive-hover: var(--color-base-20);
-  --interactive-accent: var(--color-cyan);
-  --interactive-accent-hover: #2459b7;
-  --input-shadow: rgba(53, 48, 71, 0.08);
-  --input-shadow-hover: rgba(53, 48, 71, 0.12);
-  --checkbox-color: var(--color-green);
-  --checkbox-color-hover: var(--color-green);
-  --checkbox-marker-color: var(--color-base-00);
-
-  /* Navigation and window chrome */
-  --titlebar-background: var(--color-base-10);
-  --titlebar-background-focused: var(--color-base-10);
-  --ribbon-background: var(--color-base-10);
-  --ribbon-background-collapsed: var(--color-base-10);
-  --nav-item-color: var(--color-base-60);
-  --nav-item-color-hover: var(--color-base-100);
-  --nav-item-color-active: var(--color-base-100);
-  --nav-item-background-hover: var(--color-base-20);
-  --nav-item-background-active: var(--color-base-20);
-  --tab-text-color: var(--color-base-60);
-  --tab-text-color-active: var(--color-base-100);
-  --tab-container-background: var(--color-base-10);
-  --tab-background-active: var(--color-base-00);
-  --icon-color: var(--color-base-60);
-  --icon-color-hover: var(--color-base-100);
-  --icon-color-active: var(--color-cyan);
-
-  /* Markdown and code */
+  --modal-background: var(--background-secondary);
+  --background-modifier-cover: var(--moonbloom-backdrop);
+  --background-modifier-hover: #35304714;
+  --background-modifier-active-hover: var(--moonbloom-base-20);
+  --background-modifier-border: var(--moonbloom-base-20);
+  --background-modifier-border-hover: var(--moonbloom-base-60);
+  --background-modifier-border-focus: #4b74c5;
+  --input-focus-border-color: #4b74c5;
+  --background-modifier-form-field: var(--moonbloom-base-00);
+  --background-modifier-form-field-highlighted: var(--moonbloom-base-10);
+  --background-modifier-box-shadow: #3530472e;
+  --background-modifier-success: #cee4e1;
+  --background-modifier-error: #f1d1e2;
+  --background-modifier-error-hover: #b81b6c20;
+  --background-modifier-message: var(--moonbloom-base-10);
+  --text-normal: var(--moonbloom-base-100);
+  --text-muted: var(--moonbloom-base-60);
+  --text-faint: var(--moonbloom-base-60);
+  --text-on-accent: var(--moonbloom-base-00);
+  --text-on-accent-inverted: var(--moonbloom-base-100);
+  --text-success: var(--moonbloom-color-green);
+  --text-warning: var(--moonbloom-color-orange);
+  --text-error: var(--moonbloom-color-red);
+  --text-accent: var(--moonbloom-color-accent-1);
+  --text-accent-hover: var(--moonbloom-color-accent-2);
+  --text-selection: #2c63c82e;
+  --text-highlight-bg: #fac268;
+  --highlight-background: var(--text-highlight-bg);
+  --interactive-normal: var(--moonbloom-base-10);
+  --interactive-hover: var(--moonbloom-base-20);
+  --interactive-accent: var(--moonbloom-color-cyan);
+  --interactive-accent-hover: #285ab6;
+  --input-shadow: inset 0 0 0 1px #35304714, 0 1px 2px 0 #35304714, 0 0 0 0 transparent;
+  --input-shadow-hover: inset 0 0 0 1px #3530471f, 0 1px 2px 0 #3530471f, 0 0 0 0 transparent;
+  --checkbox-color: var(--moonbloom-color-green);
+  --checkbox-color-hover: var(--moonbloom-color-green);
+  --checkbox-marker-color: var(--moonbloom-base-00);
+  --titlebar-background: var(--moonbloom-base-10);
+  --titlebar-background-focused: var(--moonbloom-base-10);
+  --ribbon-background: var(--moonbloom-base-10);
+  --ribbon-background-collapsed: var(--moonbloom-base-10);
+  --nav-item-color: var(--moonbloom-base-60);
+  --nav-item-color-hover: var(--moonbloom-base-100);
+  --nav-item-color-active: var(--moonbloom-base-100);
+  --nav-item-background-hover: var(--moonbloom-base-20);
+  --nav-item-background-active: var(--moonbloom-base-20);
+  --tab-text-color: var(--moonbloom-base-60);
+  --tab-text-color-active: var(--moonbloom-base-100);
+  --tab-container-background: var(--moonbloom-base-10);
+  --tab-background-active: var(--moonbloom-base-00);
+  --icon-color: var(--moonbloom-base-60);
+  --icon-color-hover: var(--moonbloom-base-100);
+  --icon-color-active: var(--moonbloom-color-cyan);
   --heading-formatting: var(--text-normal);
   --h1-color: var(--text-normal);
   --h2-color: var(--text-normal);
@@ -115,142 +130,171 @@ Moonbloom for Obsidian
   --h4-weight: 600;
   --h5-weight: 600;
   --h6-weight: 600;
+  --callout-default: var(--moonbloom-color-purple);
+  --callout-summary: var(--moonbloom-color-cyan);
+  --callout-info: var(--moonbloom-color-cyan);
+  --callout-tip: var(--moonbloom-color-green);
+  --callout-success: var(--moonbloom-color-green);
+  --callout-question: var(--moonbloom-color-purple);
+  --callout-warning: var(--moonbloom-color-yellow);
+  --callout-fail: var(--moonbloom-color-red);
+  --callout-error: var(--moonbloom-color-red);
+  --callout-example: var(--moonbloom-color-purple);
+  --callout-quote: var(--moonbloom-base-50);
   --inline-title-color: var(--text-normal);
   --bold-color: var(--text-normal);
   --italic-color: var(--text-normal);
-  --link-color: var(--color-cyan);
-  --link-color-hover: var(--color-cyan);
-  --link-external-color: var(--color-cyan);
-  --link-external-color-hover: var(--color-cyan);
-  --link-unresolved-color: var(--color-cyan);
+  --link-color: var(--moonbloom-color-cyan);
+  --link-color-hover: var(--moonbloom-color-cyan);
+  --link-external-color: var(--moonbloom-color-cyan);
+  --link-external-color-hover: var(--moonbloom-color-cyan);
+  --link-unresolved-color: var(--moonbloom-color-cyan);
   --link-decoration: underline;
   --link-decoration-hover: underline;
   --link-decoration-thickness: 1px;
   --list-marker-color: var(--text-normal);
   --blockquote-color: var(--text-normal);
-  --blockquote-border-color: var(--color-purple);
+  --blockquote-border-color: var(--moonbloom-color-purple);
   --blockquote-background-color: transparent;
-  --hr-color: var(--color-base-20);
-  --code-background: #f3f4fa;
-  --markdown-inline-code-background: #d7ddea;
-  --code-normal: var(--color-base-100);
-  --code-comment: var(--color-base-60);
-  --code-function: var(--color-cyan);
-  --code-important: var(--color-pink);
-  --code-keyword: var(--color-pink);
+  --hr-color: var(--moonbloom-base-20);
+  --code-background: var(--moonbloom-base-00);
+  --markdown-inline-code-background: var(--moonbloom-base-20);
+  --code-normal: var(--moonbloom-base-100);
+  --code-comment: var(--moonbloom-base-60);
+  --code-function: var(--moonbloom-color-cyan);
+  --code-important: var(--moonbloom-color-pink);
+  --code-keyword: var(--moonbloom-color-pink);
   --code-operator: var(--text-normal);
-  --code-property: var(--color-green);
+  --code-property: var(--moonbloom-color-green);
   --code-punctuation: var(--text-normal);
-  --code-string: var(--color-yellow);
-  --code-tag: var(--color-cyan);
-  --code-value: var(--color-yellow);
-  --table-header-background: var(--color-base-10);
+  --code-string: var(--moonbloom-color-yellow);
+  --code-tag: var(--moonbloom-color-cyan);
+  --code-value: var(--moonbloom-color-yellow);
+  --table-header-background: var(--moonbloom-base-10);
   --table-header-color: var(--text-normal);
   --table-header-weight: 600;
-  --table-border-color: var(--color-base-20);
+  --table-border-color: var(--moonbloom-base-20);
 }
-
 
 .theme-dark {
   color-scheme: dark;
 
-  /* Cozy Night neutral scale */
-  --color-base-00: #0d0a12;
-  --color-base-05: #17131d;
-  --color-base-10: #17131d;
-  --color-base-20: #24202f;
-  --color-base-25: #2d2839;
-  --color-base-30: #393345;
-  --color-base-35: #4b4558;
-  --color-base-40: #777181;
-  --color-base-50: #8e879a;
-  --color-base-60: #b1aaba;
-  --color-base-70: #c8c2d1;
-  --color-base-100: #e8e3ee;
-  --color-red-hover: #ad5372;
+  --moonbloom-base-00: #0d0a12;
+  --moonbloom-base-05: #16121c;
+  --moonbloom-base-10: #17131d;
+  --moonbloom-base-20: #24202f;
+  --moonbloom-base-25: #2d2839;
+  --moonbloom-base-30: #393345;
+  --moonbloom-base-35: #4b4558;
+  --moonbloom-base-40: #777181;
+  --moonbloom-base-50: #8e879a;
+  --moonbloom-base-60: #b1aaba;
+  --moonbloom-base-70: #c7c1cf;
+  --moonbloom-base-100: #e8e3ee;
+  --moonbloom-backdrop: #0d0a12a3;
+  --color-base-00: var(--moonbloom-base-00);
+  --color-base-05: var(--moonbloom-base-05);
+  --color-base-10: var(--moonbloom-base-10);
+  --color-base-20: var(--moonbloom-base-20);
+  --color-base-25: var(--moonbloom-base-25);
+  --color-base-30: var(--moonbloom-base-30);
+  --color-base-35: var(--moonbloom-base-35);
+  --color-base-40: var(--moonbloom-base-40);
+  --color-base-50: var(--moonbloom-base-50);
+  --color-base-60: var(--moonbloom-base-60);
+  --color-base-70: var(--moonbloom-base-70);
+  --color-base-100: var(--moonbloom-base-100);
+  --moonbloom-red-hover: #ad5574;
   --input-focus-shadow: 0 0 0 2px #6e9ff03d;
-
-  /* Named palette accents */
-  --color-red: #d86a91;
-  --color-green: #3fa78f;
-  --color-yellow: #d69d45;
-  --color-orange: #d69d45;
-  --color-blue: #6e9ff0;
-  --color-purple: #a779e4;
-  --color-pink: #d469c5;
-  --color-cyan: #6e9ff0;
-  --color-accent: #6e9ff0;
-  --color-accent-1: #6e9ff0;
-  --color-accent-2: #628ddd;
-  --accent-h: 219;
-  --accent-s: 81%;
-  --accent-l: 69%;
-
-  /* Surfaces and separators */
-  --background-primary: var(--color-base-00);
-  --background-primary-alt: var(--color-base-05);
-  --background-secondary: var(--color-base-10);
-  --background-secondary-alt: var(--color-base-20);
-  --menu-border-color: var(--color-base-30);
+  --moonbloom-color-red: #d86a91;
+  --moonbloom-color-green: #3fa78f;
+  --moonbloom-color-yellow: #d69d45;
+  --moonbloom-color-orange: #d69d45;
+  --moonbloom-color-blue: #6e9ff0;
+  --moonbloom-color-purple: #a779e4;
+  --moonbloom-color-pink: #d469c5;
+  --moonbloom-color-cyan: #6e9ff0;
+  --moonbloom-color-accent: #6e9ff0;
+  --moonbloom-color-accent-1: #6e9ff0;
+  --moonbloom-color-accent-2: #628ed6;
+  --moonbloom-callout-bg-purple: #1c1527;
+  --moonbloom-callout-bg-blue: #171928;
+  --moonbloom-callout-bg-green: #121a1f;
+  --moonbloom-callout-bg-yellow: #211917;
+  --moonbloom-callout-bg-red: #21141f;
+  --moonbloom-callout-bg-quote: #1a1720;
+  --color-red: var(--moonbloom-color-red);
+  --color-green: var(--moonbloom-color-green);
+  --color-yellow: var(--moonbloom-color-yellow);
+  --color-orange: var(--moonbloom-color-orange);
+  --color-blue: var(--moonbloom-color-blue);
+  --color-purple: var(--moonbloom-color-purple);
+  --color-pink: var(--moonbloom-color-pink);
+  --color-cyan: var(--moonbloom-color-cyan);
+  --color-accent: var(--moonbloom-color-accent);
+  --color-accent-1: var(--moonbloom-color-accent-1);
+  --color-accent-2: var(--moonbloom-color-accent-2);
+  --background-primary: var(--moonbloom-base-00);
+  --background-primary-alt: var(--moonbloom-base-05);
+  --background-secondary: var(--moonbloom-base-10);
+  --background-secondary-alt: var(--moonbloom-base-20);
+  --moonbloom-border-color: var(--moonbloom-base-30);
+  --menu-border-color: var(--moonbloom-border-color);
   --workspace-background-translucent: var(--background-secondary);
+  --modal-background: var(--background-secondary);
+  --background-modifier-cover: var(--moonbloom-backdrop);
   --background-modifier-hover: #e8e3ee0f;
-  --background-modifier-active-hover: var(--color-base-20);
-  --background-modifier-border: var(--color-base-20);
-  --background-modifier-border-hover: var(--color-base-60);
-  --background-modifier-border-focus: #6e9ff0;
-  --input-focus-border-color: #6e9ff0;
-  --background-modifier-form-field: var(--color-base-00);
-  --background-modifier-form-field-highlighted: var(--color-base-10);
-  --background-modifier-box-shadow: #0000006b;
-  --background-modifier-success: #19372f;
-  --background-modifier-error: #402431;
-  --background-modifier-error-hover: #523041;
-  --background-modifier-message: var(--color-base-10);
-
-  /* Text and selection */
-  --text-normal: #e8e3ee;
-  --text-muted: #b1aaba;
-  --text-faint: #b1aaba;
-  --text-on-accent: #0d0a12;
-  --text-on-accent-inverted: #0d0a12;
-  --text-success: #9bd5c3;
-  --text-warning: #e3c18c;
-  --text-error: #e9a1b7;
-  --text-accent: #6e9ff0;
-  --text-accent-hover: #628ddd;
-  --text-selection: rgba(110, 159, 240, 0.28);
-  --text-highlight-bg: #403323;
-
-  /* Controls and links */
-  --interactive-normal: var(--color-base-10);
-  --interactive-hover: var(--color-base-20);
-  --interactive-accent: var(--color-cyan);
-  --interactive-accent-hover: #628ddd;
-  --input-shadow: rgba(0, 0, 0, 0.22);
-  --input-shadow-hover: rgba(0, 0, 0, 0.30);
-  --checkbox-color: var(--color-green);
-  --checkbox-color-hover: var(--color-green);
-  --checkbox-marker-color: var(--color-base-00);
-
-  /* Navigation and window chrome */
-  --titlebar-background: var(--color-base-10);
-  --titlebar-background-focused: var(--color-base-10);
-  --ribbon-background: var(--color-base-10);
-  --ribbon-background-collapsed: var(--color-base-10);
-  --nav-item-color: var(--color-base-60);
-  --nav-item-color-hover: var(--color-base-100);
-  --nav-item-color-active: var(--color-base-100);
-  --nav-item-background-hover: var(--color-base-20);
-  --nav-item-background-active: var(--color-base-20);
-  --tab-text-color: var(--color-base-60);
-  --tab-text-color-active: var(--color-base-100);
-  --tab-container-background: var(--color-base-10);
-  --tab-background-active: var(--color-base-00);
-  --icon-color: var(--color-base-60);
-  --icon-color-hover: var(--color-base-100);
-  --icon-color-active: var(--color-cyan);
-
-  /* Markdown and code */
+  --background-modifier-active-hover: var(--moonbloom-base-20);
+  --background-modifier-border: var(--moonbloom-base-20);
+  --background-modifier-border-hover: var(--moonbloom-base-60);
+  --background-modifier-border-focus: var(--moonbloom-color-accent);
+  --input-focus-border-color: var(--moonbloom-color-accent);
+  --background-modifier-form-field: var(--moonbloom-base-00);
+  --background-modifier-form-field-highlighted: var(--moonbloom-base-10);
+  --background-modifier-box-shadow: #0d0a126b;
+  --background-modifier-success: #15372f;
+  --background-modifier-error: #402232;
+  --background-modifier-error-hover: #532e41;
+  --background-modifier-message: var(--moonbloom-base-10);
+  --text-normal: var(--moonbloom-base-100);
+  --text-muted: var(--moonbloom-base-60);
+  --text-faint: var(--moonbloom-base-60);
+  --text-on-accent: var(--moonbloom-base-00);
+  --text-on-accent-inverted: var(--moonbloom-base-00);
+  --text-success: var(--moonbloom-color-green);
+  --text-warning: var(--moonbloom-color-orange);
+  --text-error: var(--moonbloom-color-red);
+  --text-accent: var(--moonbloom-color-accent-1);
+  --text-accent-hover: var(--moonbloom-color-accent-2);
+  --text-selection: #6e9ff038;
+  --moonbloom-color-highlight: #1e5045;
+  --text-highlight-bg: var(--moonbloom-color-highlight);
+  --highlight-background: var(--moonbloom-color-highlight);
+  --interactive-normal: var(--moonbloom-base-10);
+  --interactive-hover: var(--moonbloom-base-20);
+  --interactive-accent: var(--moonbloom-color-cyan);
+  --interactive-accent-hover: var(--moonbloom-color-accent-2);
+  --input-shadow: inset 0 0 0 1px #0d0a1238, 0 1px 2px 0 #0d0a1238, 0 0 0 0 transparent;
+  --input-shadow-hover: inset 0 0 0 1px #0d0a124d, 0 1px 2px 0 #0d0a124d, 0 0 0 0 transparent;
+  --checkbox-color: var(--moonbloom-color-green);
+  --checkbox-color-hover: var(--moonbloom-color-green);
+  --checkbox-marker-color: var(--moonbloom-base-00);
+  --titlebar-background: var(--moonbloom-base-10);
+  --titlebar-background-focused: var(--moonbloom-base-10);
+  --ribbon-background: var(--moonbloom-base-10);
+  --ribbon-background-collapsed: var(--moonbloom-base-10);
+  --nav-item-color: var(--moonbloom-base-60);
+  --nav-item-color-hover: var(--moonbloom-base-100);
+  --nav-item-color-active: var(--moonbloom-base-100);
+  --nav-item-background-hover: var(--moonbloom-base-20);
+  --nav-item-background-active: var(--moonbloom-base-20);
+  --tab-text-color: var(--moonbloom-base-60);
+  --tab-text-color-active: var(--moonbloom-base-100);
+  --tab-container-background: var(--moonbloom-base-10);
+  --tab-background-active: var(--moonbloom-base-00);
+  --icon-color: var(--moonbloom-base-60);
+  --icon-color-hover: var(--moonbloom-base-100);
+  --icon-color-active: var(--moonbloom-color-cyan);
   --heading-formatting: var(--text-normal);
   --h1-color: var(--text-normal);
   --h2-color: var(--text-normal);
@@ -264,68 +308,107 @@ Moonbloom for Obsidian
   --h4-weight: 600;
   --h5-weight: 600;
   --h6-weight: 600;
+  --callout-default: var(--moonbloom-color-purple);
+  --callout-summary: var(--moonbloom-color-cyan);
+  --callout-info: var(--moonbloom-color-cyan);
+  --callout-tip: var(--moonbloom-color-green);
+  --callout-success: var(--moonbloom-color-green);
+  --callout-question: var(--moonbloom-color-purple);
+  --callout-warning: var(--moonbloom-color-yellow);
+  --callout-fail: var(--moonbloom-color-red);
+  --callout-error: var(--moonbloom-color-red);
+  --callout-example: var(--moonbloom-color-purple);
+  --callout-quote: var(--moonbloom-base-50);
   --inline-title-color: var(--text-normal);
   --bold-color: var(--text-normal);
   --italic-color: var(--text-normal);
-  --link-color: var(--color-cyan);
-  --link-color-hover: var(--color-cyan);
-  --link-external-color: var(--color-cyan);
-  --link-external-color-hover: var(--color-cyan);
-  --link-unresolved-color: var(--color-cyan);
+  --link-color: var(--moonbloom-color-cyan);
+  --link-color-hover: var(--moonbloom-color-cyan);
+  --link-external-color: var(--moonbloom-color-cyan);
+  --link-external-color-hover: var(--moonbloom-color-cyan);
+  --link-unresolved-color: var(--moonbloom-color-cyan);
   --link-decoration: underline;
   --link-decoration-hover: underline;
   --link-decoration-thickness: 1px;
   --list-marker-color: var(--text-normal);
   --blockquote-color: var(--text-normal);
-  --blockquote-border-color: var(--color-purple);
+  --blockquote-border-color: var(--moonbloom-color-purple);
   --blockquote-background-color: transparent;
-  --hr-color: var(--color-base-20);
-  --code-background: #1b1722;
+  --hr-color: var(--moonbloom-base-20);
+  --code-background: #24202f;
   --markdown-inline-code-background: #24202f;
-  --code-normal: var(--color-base-100);
-  --code-comment: var(--color-base-60);
-  --code-function: var(--color-cyan);
-  --code-important: var(--color-pink);
-  --code-keyword: var(--color-pink);
+  --code-normal: var(--moonbloom-base-100);
+  --code-comment: var(--moonbloom-base-60);
+  --code-function: var(--moonbloom-color-cyan);
+  --code-important: var(--moonbloom-color-pink);
+  --code-keyword: var(--moonbloom-color-pink);
   --code-operator: var(--text-normal);
-  --code-property: var(--color-green);
+  --code-property: var(--moonbloom-color-green);
   --code-punctuation: var(--text-normal);
-  --code-string: var(--color-yellow);
-  --code-tag: var(--color-cyan);
-  --code-value: var(--color-yellow);
-  --table-header-background: var(--color-base-10);
+  --code-string: var(--moonbloom-color-yellow);
+  --code-tag: var(--moonbloom-color-cyan);
+  --code-value: var(--moonbloom-color-yellow);
+  --table-header-background: var(--moonbloom-base-10);
   --table-header-color: var(--text-normal);
   --table-header-weight: 600;
-  --table-border-color: var(--color-base-20);
+  --table-border-color: var(--moonbloom-base-20);
 }
-
-/* Obsidian 1.15.1 resets these base tokens on mobile dark mode. */
-body.is-mobile.theme-dark {
-  --color-base-00: #0d0a12;
-  --color-base-05: #17131d;
-  --color-base-10: #17131d;
-  --color-base-20: #24202f;
-  --background-primary: #0d0a12;
-  --background-primary-alt: #17131d;
-  --background-secondary: #17131d;
-  --background-secondary-alt: #24202f;
-  --system-status-background: #0d0a12;
-  --mobile-sidebar-background: #17131d;
-  --workspace-background-translucent: #17131d;
-}
-
 
 .tooltip {
-  background-color: var(--color-base-10);
-  border: 1px solid var(--color-base-20);
+  background-color: var(--moonbloom-base-10);
+  border: 1px solid var(--moonbloom-base-20);
   color: var(--text-normal);
 }
 
-/* Apply Moonbloom surfaces explicitly to the app shell and desktop sidebars. */
+body {
+  --moonbloom-block-radius: 8px;
+  --callout-radius: var(--moonbloom-block-radius);
+}
+
+.theme-light {
+  --toggle-background: var(--moonbloom-base-30);
+  --toggle-thumb-color: var(--moonbloom-base-00);
+  --moonbloom-toggle-thumb-active: var(--moonbloom-base-00);
+  --toggle-thumb-shadow: 0 1px 2px #3530472e;
+  --toggle-thumb-scale-active: 1;
+}
+
+.theme-dark {
+  --toggle-background: var(--moonbloom-base-50);
+  --toggle-thumb-color: var(--moonbloom-base-100);
+  --moonbloom-toggle-thumb-active: var(--moonbloom-base-100);
+  --toggle-thumb-shadow: 0 1px 2px #0d0a126b;
+  --toggle-thumb-scale-active: 1;
+}
+
+.checkbox-container {
+  background-color: var(--toggle-background);
+}
+
+.checkbox-container.is-enabled {
+  background-color: var(--interactive-accent);
+
+  --toggle-thumb-color: var(--moonbloom-toggle-thumb-active);
+  --toggle-thumb-scale-active: 1;
+}
+
+.checkbox-container.is-enabled:not(.is-disabled):hover {
+  background-color: var(--interactive-accent-hover);
+}
+
+.checkbox-container::after {
+  background-color: var(--toggle-thumb-color);
+  box-shadow: var(--toggle-thumb-shadow);
+}
+
+.checkbox-container.is-enabled::after {
+  background-color: var(--moonbloom-toggle-thumb-active);
+  box-shadow: var(--toggle-thumb-shadow);
+}
+
 body,
 .app-container,
-.workspace,
-.workspace-leaf-content {
+.workspace {
   background-color: var(--background-primary);
 }
 
@@ -335,12 +418,10 @@ body,
   background-color: var(--background-secondary);
 }
 
-/* Apply the palette tokens to the app canvas. */
 body.theme-light,
 body.theme-light .app-container,
 body.theme-light .workspace,
 body.theme-light .workspace-tab-container,
-body.theme-light .workspace-leaf-content,
 body.theme-light .view-content,
 body.theme-light .markdown-preview-view {
   background-color: var(--background-primary);
@@ -350,7 +431,6 @@ body.theme-dark,
 body.theme-dark .app-container,
 body.theme-dark .workspace,
 body.theme-dark .workspace-tab-container,
-body.theme-dark .workspace-leaf-content,
 body.theme-dark .view-content,
 body.theme-dark .markdown-preview-view {
   background-color: var(--background-primary);
@@ -361,73 +441,40 @@ body.theme-dark .markdown-preview-view {
   background-color: var(--background-secondary);
 }
 
-body.theme-light .workspace-split.mod-left-split,
-body.theme-light .workspace-split.mod-right-split,
-body.theme-light .workspace-split.mod-left-split .workspace-leaf-content,
-body.theme-light .workspace-split.mod-right-split .workspace-leaf-content,
-body.theme-light .workspace-ribbon,
-body.theme-light.is-mobile .workspace-drawer,
-body.theme-light.is-mobile .workspace-drawer .workspace-drawer-inner,
-body.theme-light.is-mobile .workspace-drawer .workspace-leaf,
-body.theme-light.is-mobile .workspace-drawer .workspace-leaf-content,
-body.theme-light.is-mobile .workspace-drawer .nav-files-container {
-  background-color: #eceef8 !important;
+body.is-mobile .workspace-drawer {
+  --mobile-sidebar-background: var(--background-secondary);
 }
 
-body.theme-dark .workspace-split.mod-left-split,
-body.theme-dark .workspace-split.mod-right-split,
-body.theme-dark .workspace-split.mod-left-split .workspace-leaf-content,
-body.theme-dark .workspace-split.mod-right-split .workspace-leaf-content,
-body.theme-dark .workspace-ribbon,
-body.theme-dark.is-mobile .workspace-drawer,
-body.theme-dark.is-mobile .workspace-drawer .workspace-drawer-inner,
-body.theme-dark.is-mobile .workspace-drawer .workspace-leaf,
-body.theme-dark.is-mobile .workspace-drawer .workspace-leaf-content,
-body.theme-dark.is-mobile .workspace-drawer .nav-files-container {
-  background-color: #17131d !important;
-}
-
-body.theme-light .mobile-navbar,
-body.theme-light .mobile-toolbar {
-  background-color: #edeff6 !important;
-}
-
-body.theme-dark .mobile-navbar,
-body.theme-dark .mobile-toolbar {
-  background-color: #0d0a12 !important;
-}
-
-body.theme-light .notice-container .notice,
-body.theme-light.is-phone .notice {
-  background-color: #eceef8 !important;
-}
-
-body.theme-dark .notice-container .notice,
-body.theme-dark.is-phone .notice {
-  background-color: #17131d !important;
+.workspace-drawer .nav-files-container,
+.workspace-split.mod-left-split .nav-files-container {
+  background-color: var(--background-secondary);
 }
 
 .tooltip .tooltip-arrow {
-  border-bottom-color: var(--color-base-20);
+  border-bottom-color: var(--moonbloom-base-20);
 }
 
 .tooltip.mod-right .tooltip-arrow {
-  border-right-color: var(--color-base-20);
+  border-right-color: var(--moonbloom-base-20);
 }
 
 .tooltip.mod-left .tooltip-arrow {
-  border-left-color: var(--color-base-20);
+  border-left-color: var(--moonbloom-base-20);
 }
 
 .tooltip.mod-top .tooltip-arrow {
-  border-top-color: var(--color-base-20);
+  border-top-color: var(--moonbloom-base-20);
 }
 
-/* Keep mobile actions and notices readable in both color schemes. */
+.pull-action button,
+.pull-action a {
+  color: var(--text-accent);
+}
+
 .notice-container .notice,
 .is-phone .notice {
-  background-color: var(--color-base-10);
-  border: 1px solid var(--color-base-30);
+  background-color: var(--moonbloom-base-10);
+  border: 1px solid var(--moonbloom-border-color);
   color: var(--text-normal);
 }
 
@@ -437,19 +484,14 @@ body.theme-dark.is-phone .notice {
 }
 
 .pull-action {
-  background-color: var(--color-base-10);
-  border: 1px solid var(--color-base-30);
+  background-color: var(--moonbloom-base-10);
+  border: 1px solid var(--moonbloom-border-color);
   color: var(--text-normal);
 }
 
 .pull-action.mod-activated {
   background-color: var(--interactive-hover);
   color: var(--text-normal);
-}
-
-.pull-action button,
-.pull-action a {
-  color: var(--text-accent);
 }
 
 .setting-hotkey.has-conflict,
@@ -459,17 +501,17 @@ body.theme-dark.is-phone .notice {
 }
 
 .nav-folder-title {
-  --nav-item-color: var(--color-green);
+  --nav-item-color: var(--moonbloom-color-green);
 }
 
 .markdown-source-view.mod-cm6 {
-  --list-marker-color: var(--color-green);
-  --blockquote-border-color: var(--color-green);
+  --list-marker-color: var(--moonbloom-color-green);
+  --blockquote-border-color: var(--moonbloom-color-green);
 }
 
 .markdown-source-view.mod-cm6 .cm-inline-code,
 .markdown-source-view.mod-cm6 .cm-formatting-code {
-  color: var(--color-green);
+  color: var(--moonbloom-color-green);
   background-color: transparent;
 }
 
@@ -479,31 +521,81 @@ body.theme-dark.is-phone .notice {
 }
 
 .theme-dark .markdown-rendered :not(pre) > code {
-  color: var(--color-cyan);
+  color: var(--moonbloom-color-cyan);
 }
 
 .markdown-rendered {
   --list-marker-color: var(--text-normal);
-  --blockquote-border-color: var(--color-cyan);
-  --blockquote-background-color: var(--color-base-10);
+  --blockquote-border-color: var(--moonbloom-color-cyan);
+  --blockquote-background-color: var(--moonbloom-base-10);
 }
 
-.markdown-rendered .callout[data-callout="note"],
-.markdown-rendered .callout[data-callout="info"] {
-  background-color: var(--color-base-10);
-  border-inline-start: 3px solid var(--color-cyan);
+.markdown-rendered .callout {
+  border-inline-start: 0;
 }
 
-.markdown-rendered .callout[data-callout="note"] .callout-title,
-.markdown-rendered .callout[data-callout="info"] .callout-title {
-  color: var(--color-cyan);
+.is-mobile .markdown-rendered .callout {
+  border: 0;
 }
 
+.is-mobile .markdown-rendered .callout[data-callout="note"] {
+  background-color: var(--moonbloom-callout-bg-purple);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="info"] {
+  background-color: var(--moonbloom-callout-bg-blue);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="summary"],
+.is-mobile .markdown-rendered .callout[data-callout="abstract"],
+.is-mobile .markdown-rendered .callout[data-callout="tldr"] {
+  background-color: var(--moonbloom-callout-bg-blue);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="tip"],
+.is-mobile .markdown-rendered .callout[data-callout="hint"],
+.is-mobile .markdown-rendered .callout[data-callout="success"],
+.is-mobile .markdown-rendered .callout[data-callout="check"],
+.is-mobile .markdown-rendered .callout[data-callout="done"] {
+  background-color: var(--moonbloom-callout-bg-green);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="question"],
+.is-mobile .markdown-rendered .callout[data-callout="help"],
+.is-mobile .markdown-rendered .callout[data-callout="faq"],
+.is-mobile .markdown-rendered .callout[data-callout="example"],
+.is-mobile .markdown-rendered .callout[data-callout="important"] {
+  background-color: var(--moonbloom-callout-bg-purple);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="warning"],
+.is-mobile .markdown-rendered .callout[data-callout="caution"],
+.is-mobile .markdown-rendered .callout[data-callout="attention"] {
+  background-color: var(--moonbloom-callout-bg-yellow);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="fail"],
+.is-mobile .markdown-rendered .callout[data-callout="failure"],
+.is-mobile .markdown-rendered .callout[data-callout="missing"],
+.is-mobile .markdown-rendered .callout[data-callout="error"],
+.is-mobile .markdown-rendered .callout[data-callout="danger"],
+.is-mobile .markdown-rendered .callout[data-callout="bug"] {
+  background-color: var(--moonbloom-callout-bg-red);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="quote"],
+.is-mobile .markdown-rendered .callout[data-callout="cite"] {
+  background-color: var(--moonbloom-callout-bg-quote);
+}
+
+.is-mobile .markdown-rendered .callout[data-callout="todo"] {
+  background-color: var(--moonbloom-callout-bg-blue);
+}
 
 .markdown-rendered table {
-  border: 1px solid var(--color-base-30);
+  border: 1px solid var(--moonbloom-border-color);
   border-collapse: separate;
-  border-radius: 8px;
+  border-radius: var(--moonbloom-block-radius);
   border-spacing: 0;
   overflow: hidden;
 }
@@ -529,34 +621,37 @@ body.theme-dark.is-phone .notice {
 }
 
 .markdown-rendered table tbody tr:nth-child(even) > td {
-  background-color: var(--color-base-10);
+  background-color: var(--moonbloom-base-10);
 }
 
-.mod-settings .setting-item-control button:not(.clickable-icon):not(.color-input-button) {
+.modal-button-container button:not(.mod-warning, .mod-destructive) {
   background-color: var(--interactive-normal);
-  border: 1px solid var(--color-base-30);
+  border: 1px solid var(--moonbloom-border-color);
   color: var(--text-normal);
 }
 
-.mod-settings .setting-item-control button:not(.clickable-icon):not(.color-input-button):hover {
+.mod-settings .setting-item-control button:not(.clickable-icon, .color-input-button) {
+  background-color: var(--interactive-normal);
+  border: 1px solid var(--moonbloom-border-color);
+  color: var(--text-normal);
+}
+
+.mod-settings .setting-item-control button:not(.clickable-icon, .color-input-button):hover {
   background-color: var(--interactive-hover);
-  border-color: var(--color-base-35);
+  border-color: var(--moonbloom-base-35);
   color: var(--text-normal);
 }
 
-.modal-button-container button:not(.mod-warning):not(.mod-destructive) {
-  background-color: var(--interactive-normal);
-  border: 1px solid var(--color-base-30);
-  color: var(--text-normal);
+.modal-container.mod-confirmation .modal {
+  border-color: var(--moonbloom-border-color);
 }
 
-/* Destructive actions use the Misty Dawn rose instead of Obsidian's default red. */
 button.mod-warning,
 button.mod-destructive,
 .modal-button-container button.mod-warning,
 .modal-button-container button.mod-destructive {
-  background-color: var(--color-red);
-  border-color: var(--color-red);
+  background-color: var(--moonbloom-color-red);
+  border-color: var(--moonbloom-color-red);
   color: var(--text-on-accent);
 }
 
@@ -564,13 +659,13 @@ button.mod-warning:hover,
 button.mod-destructive:hover,
 .modal-button-container button.mod-warning:hover,
 .modal-button-container button.mod-destructive:hover {
-  background-color: var(--color-red-hover);
-  border-color: var(--color-red-hover);
+  background-color: var(--moonbloom-red-hover);
+  border-color: var(--moonbloom-red-hover);
   color: var(--text-on-accent);
 }
 
 .clickable-icon.mod-warning {
-  color: var(--color-red);
+  color: var(--moonbloom-color-red);
 }
 
 .clickable-icon.mod-warning:hover,
@@ -578,18 +673,18 @@ button.mod-destructive:hover,
 .workspace-tab-header .workspace-tab-header-inner-close-button:hover,
 .titlebar-button.mod-close:hover {
   background-color: var(--background-modifier-error);
-  color: var(--color-red);
+  color: var(--moonbloom-color-red);
 }
 
 .mod-settings .setting-item-control .dropdown {
   background-color: var(--interactive-normal);
-  border: 1px solid var(--color-base-30);
+  border: 1px solid var(--moonbloom-border-color);
   color: var(--text-normal);
 }
 
 .mod-settings .setting-item-control .dropdown:hover {
   background-color: var(--interactive-hover);
-  border-color: var(--color-base-35);
+  border-color: var(--moonbloom-base-35);
 }
 
 .mod-settings .setting-item-control .dropdown:focus {
@@ -598,42 +693,33 @@ button.mod-destructive:hover,
 }
 
 .markdown-source-view.mod-cm6 .HyperMD-codeblock {
-  border-right: 1px solid var(--color-base-30);
-  border-left: 1px solid var(--color-base-30);
+  border-right: 1px solid var(--moonbloom-border-color);
+  border-left: 1px solid var(--moonbloom-border-color);
   background-color: var(--code-background);
 }
 
 .theme-dark .markdown-source-view.mod-cm6 .HyperMD-codeblock {
-  background-color: #17131d;
+  background-color: var(--moonbloom-base-10);
 }
 
 .markdown-source-view.mod-cm6 .HyperMD-codeblock-begin {
-  border-top: 1px solid var(--color-base-30);
-  border-radius: 8px 8px 0 0;
+  border-top: 1px solid var(--moonbloom-border-color);
+  border-radius: var(--moonbloom-block-radius) var(--moonbloom-block-radius) 0 0;
 }
 
 .markdown-source-view.mod-cm6 .HyperMD-codeblock-end {
-  border-bottom: 1px solid var(--color-base-30);
-  border-radius: 0 0 8px 8px;
+  border-bottom: 1px solid var(--moonbloom-border-color);
+  border-radius: 0 0 var(--moonbloom-block-radius) var(--moonbloom-block-radius);
 }
 
 .markdown-rendered pre {
   background-color: var(--code-background);
-  border: 1px solid var(--color-base-30);
-  border-radius: 8px;
+  border: 1px solid var(--moonbloom-border-color);
+  border-radius: var(--moonbloom-block-radius);
 }
 
 .theme-dark .markdown-rendered pre {
-  background-color: #17131d;
-}
-
-/* Style the mobile file-manager header and the whole opened tab selector. */
-body.is-mobile .workspace-drawer,
-body.is-mobile .workspace-drawer .workspace-drawer-inner,
-body.is-mobile .workspace-drawer .workspace-leaf,
-body.is-mobile .workspace-drawer .workspace-leaf-content,
-body.is-mobile .workspace-drawer .nav-files-container {
-  background-color: var(--background-secondary) !important;
+  background-color: var(--moonbloom-base-10);
 }
 
 body.is-mobile .mobile-navbar,
@@ -641,56 +727,98 @@ body.is-mobile .mobile-toolbar {
   background-color: var(--background-primary);
 }
 
-body.is-mobile .workspace-drawer .workspace-drawer-tab-options .workspace-drawer-tab-select .workspace-tab-header-inner,
+body.is-mobile
+  .workspace-drawer
+  .workspace-drawer-tab-options
+  .workspace-drawer-tab-select
+  .workspace-tab-header-inner,
 body.is-mobile .workspace-drawer .workspace-drawer-active-tab-header {
-  background-color: var(--color-base-10) !important;
-  border: 1px solid var(--color-base-30) !important;
-  border-radius: 18px !important;
+  background-color: var(--moonbloom-base-10);
+  border: 1px solid var(--moonbloom-border-color);
+  border-radius: 18px;
 }
 
 body.is-mobile .workspace-drawer .workspace-drawer-tab-options-list {
-  background-color: var(--color-base-10) !important;
-  border: 1px solid var(--color-base-30) !important;
-  border-radius: 18px !important;
+  background-color: var(--moonbloom-base-10);
+  border: 1px solid var(--moonbloom-border-color);
+  border-radius: 18px;
+  box-shadow: none;
 }
 
-body.is-mobile .workspace-drawer .workspace-drawer-tab-options:not(.is-collapsed) .workspace-tab-header.is-active .workspace-tab-header-inner,
-body.is-mobile .workspace-drawer .workspace-drawer-tab-options-list .workspace-tab-header.is-active .workspace-tab-header-inner,
-body.is-mobile .workspace-drawer .workspace-drawer-tab-options-list .workspace-drawer-tab-option-item.is-active {
-  background-color: var(--color-base-20) !important;
-  border: 1px solid var(--color-base-30) !important;
-  border-radius: 18px !important;
+body.is-mobile
+  .workspace-drawer
+  :is(
+    .workspace-drawer-tab-options-list .workspace-tab-header.is-active .workspace-tab-header-inner,
+    .workspace-drawer-tab-options-list .workspace-drawer-tab-option-item.is-active,
+    .workspace-drawer-tab-options:not(.is-collapsed)
+      .workspace-tab-header.is-active
+      .workspace-tab-header-inner
+  ) {
+  background-color: var(--moonbloom-base-20);
+  border-radius: 14px;
 }
 
-/* Keep subtle outlines on the mobile file context menu and its actions. */
 body.is-phone > .menu {
-  background-color: var(--color-base-10) !important;
-  border: 1px solid var(--color-base-30) !important;
+  background-color: var(--moonbloom-base-10);
+  border: 1px solid var(--moonbloom-border-color);
+  border-radius: 28px;
 }
 
 body.is-phone > .menu .menu-scroll {
-  background-color: var(--color-base-10) !important;
+  background-color: var(--moonbloom-base-10);
 }
 
-body.is-phone > .menu .menu-item:not(.is-label) {
-  border: 1px solid var(--color-base-30) !important;
-  border-radius: 18px !important;
-  margin: 4px 10px;
+body.is-phone > .menu .menu-item:not(.is-label, .is-disabled) {
+  background-color: var(--moonbloom-base-10);
+  border-radius: 18px;
+  margin: 6px 8px;
 }
 
-/* Use the same opaque surface for the mobile quick-search sheet. */
+body.is-phone > .menu .menu-item:is(.selected, .mobile-tap):not(.is-disabled) {
+  background-color: var(--moonbloom-base-20);
+}
+
+body.is-phone > .menu .menu-group .menu-item:not(.is-label)::after {
+  display: none;
+}
+
 body.is-phone .prompt {
-  background-color: var(--color-base-10) !important;
-  -webkit-backdrop-filter: none !important;
-  backdrop-filter: none !important;
+  background-color: var(--moonbloom-base-10);
 }
 
 body.is-phone .prompt-results,
 body.is-phone .prompt-input-container {
-  background-color: var(--color-base-10) !important;
+  background-color: var(--moonbloom-base-10);
 }
 
 body.is-phone .prompt-input {
-  background-color: var(--color-base-10) !important;
-  border: 1px solid var(--color-base-30) !important;
+  background-color: var(--moonbloom-base-20);
+  border: 1px solid var(--moonbloom-border-color);
+}
+
+body.is-mobile.theme-light .mod-settings,
+body.is-mobile.theme-dark .mod-settings {
+  --setting-items-background: var(--moonbloom-base-10);
+}
+
+body.is-mobile.has-native-chrome.theme-light,
+body.is-mobile.has-native-chrome.theme-dark {
+  --interactive-normal: var(--moonbloom-base-10);
+  --interactive-hover: var(--moonbloom-base-20);
+}
+
+.theme-light .suggestion-highlight,
+.theme-light .search-result-file-matched-text,
+.theme-light .cm-s-obsidian span.obsidian-search-match-highlight,
+.theme-light .markdown-rendered .search-highlight {
+  background: #065b4d;
+  color: var(--moonbloom-base-00);
+}
+
+.theme-dark .suggestion-highlight,
+.theme-dark .search-result-file-matched-text,
+.theme-dark .cm-s-obsidian span.obsidian-search-match-highlight,
+.theme-dark .markdown-rendered .search-highlight {
+  background: var(--color-yellow);
+  color: var(--moonbloom-base-00);
 }
