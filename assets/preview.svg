@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Moonbloom light and dark theme preview</title>
   <rect width="800" height="900" fill="#edeff6"/>
   <rect x="800" width="800" height="900" fill="#0d0a12"/>
   <path d="M60 48h680" stroke="#c1c2d1" stroke-width="3"/>
