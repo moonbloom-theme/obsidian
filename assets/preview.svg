@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="800" height="900" fill="#edeff6"/>
+  <rect x="800" width="800" height="900" fill="#0d0a12"/>
+  <path d="M60 48h680" stroke="#c1c2d1" stroke-width="3"/>
+  <path d="M860 48h680" stroke="#393345" stroke-width="3"/>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="60" y="100" fill="#6c6678" font-size="30" font-weight="700" letter-spacing="6">LIGHT</text>
+    <text x="860" y="100" fill="#b1aaba" font-size="30" font-weight="700" letter-spacing="6">DARK</text>
+
+    <text x="780" y="300" text-anchor="end" fill="#353047" font-size="170" font-weight="750" letter-spacing="-5">Moon</text>
+    <text x="820" y="300" fill="#e8e3ee" font-size="170" font-weight="750" letter-spacing="-5">bloom</text>
+
+    <rect x="60" y="430" width="680" height="140" rx="12" fill="#f3f4f9" stroke="#c1c2d1" stroke-width="2"/>
+    <rect x="860" y="430" width="680" height="140" rx="12" fill="#17131d" stroke="#393345" stroke-width="2"/>
+
+    <text x="92" y="518" fill="#ab1a9d" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34">const</text>
+    <text x="201" y="518" fill="#353047" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34"> palette = </text>
+    <text x="408" y="518" fill="#915b05" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34">"Misty Dawn"</text>
+    <text x="644" y="518" fill="#353047" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34">;</text>
+
+    <text x="892" y="518" fill="#d469c5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34">const</text>
+    <text x="1001" y="518" fill="#e8e3ee" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34"> palette = </text>
+    <text x="1208" y="518" fill="#d69d45" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34">"Cozy Night"</text>
+    <text x="1444" y="518" fill="#e8e3ee" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="34">;</text>
+
+    <g transform="translate(60 662)">
+      <rect width="124" height="42" rx="4" fill="#2c63c8"/>
+      <rect x="139" width="124" height="42" rx="4" fill="#ab1a9d"/>
+      <rect x="278" width="124" height="42" rx="4" fill="#087a67"/>
+      <rect x="417" width="124" height="42" rx="4" fill="#b81b6c"/>
+      <rect x="556" width="124" height="42" rx="4" fill="#915b05"/>
+    </g>
+    <g transform="translate(860 662)">
+      <rect width="124" height="42" rx="4" fill="#6e9ff0"/>
+      <rect x="139" width="124" height="42" rx="4" fill="#a779e4"/>
+      <rect x="278" width="124" height="42" rx="4" fill="#3fa78f"/>
+      <rect x="417" width="124" height="42" rx="4" fill="#d86a91"/>
+      <rect x="556" width="124" height="42" rx="4" fill="#d69d45"/>
+    </g>
+
+    <path d="M60 792h680" stroke="#c1c2d1" stroke-width="3"/>
+    <path d="M860 792h680" stroke="#393345" stroke-width="3"/>
+  </g>
+</svg>

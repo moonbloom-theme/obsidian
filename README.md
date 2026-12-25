@@ -8,7 +8,7 @@
 
 Moonbloom brings together two palettes: light Misty Dawn and dark Cozy Night.
 
-![Moonbloom light and dark palettes](assets/screenshot-hq.png)
+![Moonbloom light and dark palettes](assets/preview.png)
 
 ## Usage
 
