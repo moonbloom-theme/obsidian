@@ -1,8 +1,6 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
-  "extends": [
-    "@teplostanski/biome-config/configs/base"
-  ],
+  "extends": ["@teplostanski/biome-config/configs/base"],
   "vcs": {
     "enabled": true,
     "clientKind": "git",
